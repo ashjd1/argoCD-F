@@ -5,8 +5,8 @@ metadata:
     app: argosynch
   name: argosynch
   namespace: syncphase
-    annotations: 
-      argocd.argoproj.io/hook: PreSync
+  annotations:
+    argocd.argoproj.io/hook: PreSync
 spec:
   replicas: 2
   selector:
