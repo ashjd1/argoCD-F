@@ -1,20 +1,23 @@
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: argosynch
+  name: delete-argosynch-deployment
   namespace: syncphase
   annotations:
     argocd.argoproj.io/hook: PostSync
+    argocd.argoproj.io/hook-delete-policy: HookSucceeded
 spec:
   template:
-    metadata: {}
     spec:
-      containers:
-      - name: delete-deploy
-        image: bitnami/kubectl
-        command:
-        - sh
-        - -c
-        - kubectl -n syncphase delete deployment argosynch
       restartPolicy: Never
-status: {}
+      containers:
+        - name: kubectl-delete
+          image: bitnami/kubectl
+          command:
+            - kubectl
+            - -n
+            - syncphase
+            - delete
+            - deployment
+            - argosynch
+            - --ignore-not-found=true
