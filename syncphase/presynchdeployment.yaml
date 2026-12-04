@@ -5,21 +5,19 @@ metadata:
     app: argosynch
   name: argosynch
   namespace: syncphase
-  annotations:
-    argocd.argoproj.io/hook: PreSync
 spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: argosynch
+  strategy: {}
   template:
+    metadata:
+      labels:
+        app: argosynch
     spec:
-      serviceAccountName: deployment-deleter-sa
-      restartPolicy: Never
       containers:
-        - name: kubectl-delete
-          image: bitnami/kubectl
-          command:
-            - kubectl
-            - -n
-            - syncphase
-            - delete
-            - deployment
-            - argosynch
-            - --ignore-not-found=true
+      - image: nginx
+        name: nginx
+        resources: {}
+status: {}
