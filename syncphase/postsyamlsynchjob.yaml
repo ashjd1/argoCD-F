@@ -13,12 +13,6 @@ spec:
       - command:
         - sh
         - -c
-        - echo PreSync Job executed successfully
-        - --dry-run=client
-        - -o
-        - yaml
-        image: busybox
-        name: argosynch
-        resources: {}
+        - kubectl -n syncphase delete deployment argosynch
       restartPolicy: Never
 status: {}
