@@ -1,12 +1,12 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: app1-svc
-  namespace: app1-ns
+  name: app1-svc-sync
+  namespace: syncphase
 spec:
   type: ClusterIP
   selector:
-    app: app1
+    app: app1-sync
   ports:
     - name: http
       port: 80

@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: app1
+  name: app1-sync
   labels:
-    app: app1
+    app: app1-sync
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: app1
+      app: app1-sync
   template:
     metadata:
       labels:
-        app: app1
+        app: app1-sync
     spec:
       imagePullSecrets:
         - name: dockerhub-secret
       containers:
-        - name: app1
+        - name: app1-sync
           image: ashjd/argocd-demo
           ports:
             - containerPort: 5000
