@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: argosynch
+  namespace: syncphase
+spec:
+  template:
+    metadata: {}
+    spec:
+      containers:
+      - command:
+        - sh
+        - -c
+        - echo PreSync Job executed successfully
+        - --dry-run=client
+        - -o
+        - yaml
+        image: busybox
+        name: argosynch
+        resources: {}
+      restartPolicy: Never
+status: {}
