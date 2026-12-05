@@ -8,7 +8,7 @@ metadata:
     batch.kubernetes.io/job-name: my-echo-job
     controller-uid: 33b17d7e-ffc8-4d59-bab0-a8c107a3476a
     job-name: my-echo-job-pre
-  name: my-echo-job
+  name: my-echo-job-pre
   namespace: default
   resourceVersion: "183593"
   uid: 33b17d7e-ffc8-4d59-bab0-a8c107a3476a
