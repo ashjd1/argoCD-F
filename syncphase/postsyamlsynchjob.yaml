@@ -3,6 +3,8 @@ kind: Job
 metadata:
   name: postsync-job
   namespace: syncphase
+  annotations:
+    argocd.argoproj.io/hook: PostSync
 spec:
   template:
     metadata: {}

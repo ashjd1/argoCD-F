@@ -3,6 +3,8 @@ kind: Job
 metadata:
   name: presync-job
   namespace: syncphase
+  annotations:
+    argocd.argoproj.io/hook: PreSync
 spec:
   template:
     metadata: {}
