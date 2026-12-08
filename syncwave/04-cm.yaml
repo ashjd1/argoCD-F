@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: app1-config
-  namespace: app1-ns
+  namespace: app1-syncwave
   annotations:
     argocd.argoproj.io/sync-wave: "0"
 data:
