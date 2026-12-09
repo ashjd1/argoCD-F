@@ -9,11 +9,11 @@ spec:
   sources:
     - repoURL: https://github.com/ashjd1/argoCD-F.git
       targetRevision: main
-      path: product1-be-config/argo/
+      path: AppofApps/product1/product1-be-config/argo
 
     - repoURL: https://github.com/ashjd1/argoCD-F.git
       targetRevision: main
-      path: product1-fe-config/argo/
+      path: AppofApps/product1/product1-fe-config/argo
 
   destination:
     server: https://kubernetes.default.svc

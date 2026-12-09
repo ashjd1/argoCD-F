@@ -9,7 +9,7 @@ spec:
   source:
     repoURL: https://github.com/ashjd1/argoCD-F.git
     targetRevision: main
-    path: AppofApps/product1/product1-fe
+    path: AppofApps/product1/product1-fe-config/manifests-fe
 
   destination:
     server: https://kubernetes.default.svc
