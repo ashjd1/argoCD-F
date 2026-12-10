@@ -23,7 +23,7 @@ spec:
       source:
         repoURL: https://github.com/ashjd1/argoCD-F.git
         targetRevision: HEAD
-        path: app1
+        path: appset/resources
       destination:
         server: https://kubernetes.default.svc
         namespace: "{{.namespace}}"
