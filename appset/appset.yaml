@@ -13,7 +13,7 @@ spec:
           - env: dev
             namespace: app1-dev-ns
           - env: prod
-           namespace: app1-prod-ns
+            namespace: app1-prod-ns
           - env: deploy
             namespace: app1-reploy-ns
   template:
